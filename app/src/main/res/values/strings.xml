@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rustgram</string>
+    <string name="login_title">Rustgram</string>
+    <string name="login_subtitle">Your phone number</string>
+    <string name="login_phone_hint">+91 98765 43210</string>
+    <string name="login_continue">Continue</string>
+    <string name="login_code_title">Enter the code</string>
+    <string name="login_code_hint">12345</string>
+    <string name="login_password_title">Two-step password</string>
+    <string name="login_password_hint">Password</string>
+    <string name="login_send">Sign in</string>
+    <string name="chats_title">Chats</string>
+    <string name="chat_back">Back</string>
+    <string name="state_connecting">Connecting…</string>
+    <string name="state_loading">Loading…</string>
+    <string name="error_generic">Something went wrong</string>
+</resources>

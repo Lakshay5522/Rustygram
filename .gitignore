@@ -1,0 +1,25 @@
+# Gradle / Android
+.gradle/
+build/
+local.properties
+keystore.properties
+*.jks
+*.keystore
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Rust
+rust/target/
+**/*.rs.bk
+
+# Native binaries fetched or built locally (see scripts/fetch-tdlib.sh)
+app/src/main/jniLibs/*/*.so
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Benchmarks
+bench-results/
